@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/main.css">
-    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="css/accesibilidad.css">
+    <script defer src="js/main.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
@@ -25,7 +26,7 @@
                 
             </nav>
 
-            <a href="index.html" class="nav_logo">MARCA</a>
+            <a href="index.html" class="nav_logo">BRUME</a>
 
             
             <div class="nav_iconos">
@@ -41,10 +42,6 @@
 
         <nav class="menu" data-js="menu" aria-label="Menú principal">
         <div class="menu_cabecera">
-            <ul class="menu_pestanas">
-            <li><a href="mujer_tops.html" class="menu_pestana menu_pestana--activa">Mujer</a></li>
-            <li><a href="hombre_pantalones.html" class="menu_pestana">Hombre</a></li>
-            </ul>
             <button class="icono" type="button" aria-label="Cerrar menú" data-js="cerrar-menu">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon"><path d="M3 5h18"/><path d="M3 12h18"/><path d="M3 19h18"/></svg>
             </button>
@@ -52,9 +49,8 @@
 
         <ul class="menu_lista">
             <li><a href="#" class="menu_enlace menu_enlace--destacado">Black Friday -50%</a></li>
-            <li><a href="#" class="menu_enlace">Nueva colección</a></li>
-            <li><a href="mujer_tops.html" class="menu_enlace">Tops</a></li>
-            <li><a href="#" class="menu_enlace">Vestidos</a></li>
+            <li><a href="#" class="menu_enlace">Mujer</a></li>
+            <li><a href="mujer_tops.html" class="menu_enlace">Hombre</a></li>
             <li><a href="#" class="menu_enlace">Accesorios</a></li>
         </ul>
         </nav>
@@ -62,14 +58,13 @@
 
         <section class="hero">
             <video class="hero_video" autoplay muted loop playsinline>
-            <source src="video/video_hero.mp4" type="video/mp4">
+            <source src="video/video-hero-01.mp4" type="video/mp4">
             </video>
             <div class="hero_contenido">
-                <h1c class="hero_titulo">Texto CHulo</h1>
-                <p class="hero_subtitulo">NEW COLLECTION 2026</p>
+                <h1 class="hero_titulo">BLACK FRIDAY</h1>
+                <p class="hero_subtitulo">HASTA 50%</p>
                     <div class="hero_botones">
-                        <a href="#" class="btn btn--color">Ver colección</a>
-                        <a href="#" class="btn btn--claro">Botón</a>
+                        <a href="#" class="btn">COMPRAR AHORA</a>
                     </div>
             </div>
 
@@ -136,22 +131,11 @@
         </section>
 
         <section class="nueva_coleccion">
-            <div class="coleccion_grid">
-                <div class="coleccion_media">
-                    <div class="imagen_texto">
-                        <p>2026</p>
-                        <p>NUEVA COLECCION</p>
-                        <p>NOMBRE COLECCION</p>
-                        <p>MARCA</p>
-                    </div>
-                    <div class="coleccion_imagen">
-                        <img class="coleccion_img" src="img/photoshoot_4.png" alt="Modelo con abrigo de la colección">
-                    </div>
-                </div>
-                <div class="coleccion_info">
-                    
-                </div>
+            <div class="coleccion_anuncio">
+                <h2 class="coleccion_titulo">Fiesta</h2>
+                <a href="#" class="btn btn--color">DESCUBRE MÁS</a>
             </div>
+        </div>
         </section>
     </main>
     <footer class="footer"></footer>
