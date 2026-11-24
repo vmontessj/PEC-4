@@ -1,0 +1,69 @@
+.producto_escaparate{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap:100px;
+    padding:30px;
+}
+.escaparate_contenedor{
+    position: relative; 
+           
+}
+.escaparate{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.escaparate_foto{
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+}
+.escaparate_img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.2s ease;
+}
+.escaparate_foto:hover .escaparate_img{
+    transform: scale(1.05);
+}
+
+.escaparate_informacion{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 80px;
+    
+}
+.escaparate_nombre{
+    font-size: 20px; 
+    font-weight: 300;
+    text-transform: uppercase;
+}
+.escaparate_precio{
+    font-size:18px;
+    font-weight: 400;
+}
+
+.tallas_cabecera{
+    font-size: 16px;
+    text-transform: uppercase;
+}
+.tallas{
+    list-style: none;
+    display: flex;
+    justify-content:start;
+    gap: 30px;
+}
+.talla{
+    background: none;
+    margin-top: 20px;
+    border:none;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+.talla:hover{transform: scale(1.08); }
+
+

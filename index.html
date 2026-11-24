@@ -4,17 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/main.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="header header--hero">
         <div class="contenedor_header">
             <nav class="navegador">
                 <ul class="nav_list">
-                    <li><a href="mujer.html">Mujer</a></li>
-                    <li><a href="hombre.html">Hombre</a></li>
-                    <li><a href="">Colección</a></li>
-                    <li><a href="">Promociones</a></li>
+                    <button class="icono" type="button" aria-label="Menu" data-js="abrir-menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon"><path d="M3 5h18"/><path d="M3 12h18"/><path d="M3 19h18"/></svg>
+                    </button>
+                    <button class="icono" type="button" aria-label="Buscar">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+                    </button>
                 </ul>
                 
             </nav>
@@ -23,18 +29,37 @@
 
             
             <div class="nav_iconos">
-                <button class="icono" type="button" aria-label="Buscar">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
-                </button>
                 <a class="icono" aria-label="Mi cuenta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round preview-icon"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></a>
+                <a class="icono" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></a>
                 <a class="icono" href="" aria-label="Carrito"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handbag preview-icon"><path d="M2.048 18.566A2 2 0 0 0 4 21h16a2 2 0 0 0 1.952-2.434l-2-9A2 2 0 0 0 18 8H6a2 2 0 0 0-1.952 1.566z"/><path d="M8 11V6a4 4 0 0 1 8 0v5"/></svg></a>
             </div>
 
 
         </div>
     </header>
+    <div class="menu_capa" data-js="capa-menu"></div>
 
+        <nav class="menu" data-js="menu" aria-label="Menú principal">
+        <div class="menu_cabecera">
+            <ul class="menu_pestanas">
+            <li><a href="mujer_tops.html" class="menu_pestana menu_pestana--activa">Mujer</a></li>
+            <li><a href="hombre_pantalones.html" class="menu_pestana">Hombre</a></li>
+            </ul>
+            <button class="icono" type="button" aria-label="Cerrar menú" data-js="cerrar-menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon"><path d="M3 5h18"/><path d="M3 12h18"/><path d="M3 19h18"/></svg>
+            </button>
+        </div>
+
+        <ul class="menu_lista">
+            <li><a href="#" class="menu_enlace menu_enlace--destacado">Black Friday -50%</a></li>
+            <li><a href="#" class="menu_enlace">Nueva colección</a></li>
+            <li><a href="mujer_tops.html" class="menu_enlace">Tops</a></li>
+            <li><a href="#" class="menu_enlace">Vestidos</a></li>
+            <li><a href="#" class="menu_enlace">Accesorios</a></li>
+        </ul>
+        </nav>
     <main>
+
         <section class="hero">
             <video class="hero_video" autoplay muted loop playsinline>
             <source src="video/video_hero.mp4" type="video/mp4">
@@ -43,22 +68,24 @@
                 <h1c class="hero_titulo">Texto CHulo</h1>
                 <p class="hero_subtitulo">NEW COLLECTION 2026</p>
                     <div class="hero_botones">
-                        <a href="#" class="btn btn--color">Botón</a>
+                        <a href="#" class="btn btn--color">Ver colección</a>
                         <a href="#" class="btn btn--claro">Botón</a>
                     </div>
             </div>
 
         </section>
+        
         <section class="destacados">
             <div class="seccion_cabecera">
-                 <h2 class="seccion_titulo">Nombre Sección</h2>
+                 <h2 class="seccion_titulo">NUEVAS NOVEDADES PARA TI</h2>
             </div>
 
-            <div class="contenedor_destacados">
+            <div class="contenedor_productos">
                 <article class="card_producto">
                     <div class="foto_producto">
                          <a href="#">
-                            <img class="producto" src="img/01.PRODUCTO.png" alt="Vestido negro de lentejuelas">
+                            <img class="producto" src="img/MUJER/01-mujer-producto.png" alt="Vestido negro de lentejuelas">
+                            <img class="producto producto_hover" src="img/MUJER/01-mujer-producto-hover.png" alt="">
                          </a>
                     </div>
                      <div class="info_producto">
@@ -70,7 +97,8 @@
                 <article class="card_producto">
                     <div class="foto_producto">
                          <a href="#">
-                            <img class="producto" src="img/02.PRODUCTO.png" alt="Vestido negro de lentejuelas">
+                            <img class="producto" src="img/MUJER/02-mujer-producto.png" alt="Vestido negro de lentejuelas">
+                            <img class="producto producto_hover" src="img/MUJER/02-mujer-producto-hover.png" alt="">
                          </a>
                     </div>
                      <div class="info_producto">
@@ -82,7 +110,8 @@
                 <article class="card_producto">
                     <div class="foto_producto">
                          <a href="#">
-                            <img class="producto" src="img/03.PRODUCTO.png" alt="Vestido negro de lentejuelas">
+                            <img class="producto" src="img/MUJER/03-mujer-producto.png" alt="Vestido negro de lentejuelas">
+                             <img class="producto producto_hover" src="img/MUJER/03-mujer-producto-hover.png" alt="">
                          </a>
                     </div>
                      <div class="info_producto">
@@ -94,7 +123,8 @@
                 <article class="card_producto">
                     <div class="foto_producto">
                          <a href="#">
-                            <img class="producto" src="img/04.PRODUCTO.png" alt="Vestido negro de lentejuelas">
+                            <img class="producto" src="img/MUJER/04-mujer-producto.png" alt="Vestido negro de lentejuelas">
+                            <img class="producto producto_hover" src="img/MUJER/04-mujer-producto-hover.png" alt="">
                          </a>
                     </div>
                      <div class="info_producto">
@@ -104,7 +134,25 @@
                 </article>
             </div>
         </section>
-        <section></section>
+
+        <section class="nueva_coleccion">
+            <div class="coleccion_grid">
+                <div class="coleccion_media">
+                    <div class="imagen_texto">
+                        <p>2026</p>
+                        <p>NUEVA COLECCION</p>
+                        <p>NOMBRE COLECCION</p>
+                        <p>MARCA</p>
+                    </div>
+                    <div class="coleccion_imagen">
+                        <img class="coleccion_img" src="img/photoshoot_4.png" alt="Modelo con abrigo de la colección">
+                    </div>
+                </div>
+                <div class="coleccion_info">
+                    
+                </div>
+            </div>
+        </section>
     </main>
     <footer class="footer"></footer>
 </body>
