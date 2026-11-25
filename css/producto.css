@@ -4,10 +4,7 @@
     gap:100px;
     padding:30px;
 }
-.escaparate_contenedor{
-    position: relative; 
-           
-}
+
 .escaparate{
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -53,12 +50,11 @@
 .tallas{
     list-style: none;
     display: flex;
-    justify-content:start;
     gap: 30px;
+    margin-top: 20px;
 }
 .talla{
     background: none;
-    margin-top: 20px;
     border:none;
     font-size: 15px;
     cursor: pointer;

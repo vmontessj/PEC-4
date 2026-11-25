@@ -3,44 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>BRUME</title>
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/accesibilidad.css">
     <script defer src="js/main.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="header header--hero">
         <div class="contenedor_header">
             <nav class="navegador">
                 <ul class="nav_list">
-                    <button class="icono" type="button" aria-label="Menu" data-js="abrir-menu">
+                    <li><button class="icono" type="button" aria-label="Menu" data-js="abrir-menu">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon"><path d="M3 5h18"/><path d="M3 12h18"/><path d="M3 19h18"/></svg>
-                    </button>
-                    <button class="icono" type="button" aria-label="Buscar">
+                    </button></li>
+                    <li><button class="icono" type="button" aria-label="Buscar">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
-                    </button>
+                    </button></li>
                 </ul>
                 
             </nav>
 
             <a href="index.html" class="nav_logo">BRUME</a>
 
-            
             <div class="nav_iconos">
-                <a class="icono" aria-label="Mi cuenta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round preview-icon"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></a>
-                <a class="icono" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></a>
-                <a class="icono" href="" aria-label="Carrito"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handbag preview-icon"><path d="M2.048 18.566A2 2 0 0 0 4 21h16a2 2 0 0 0 1.952-2.434l-2-9A2 2 0 0 0 18 8H6a2 2 0 0 0-1.952 1.566z"/><path d="M8 11V6a4 4 0 0 1 8 0v5"/></svg></a>
+                <ul class="nav_list">
+                    <li><button class="icono" aria-label="Mi cuenta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round preview-icon"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></button></li>
+                    <li><button class="icono" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></button></li>
+                    <li><button class="icono" href="" aria-label="Carrito"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handbag preview-icon"><path d="M2.048 18.566A2 2 0 0 0 4 21h16a2 2 0 0 0 1.952-2.434l-2-9A2 2 0 0 0 18 8H6a2 2 0 0 0-1.952 1.566z"/><path d="M8 11V6a4 4 0 0 1 8 0v5"/></svg></button></li>
+                </ul>    
             </div>
 
 
         </div>
     </header>
-    <div class="menu_capa" data-js="capa-menu"></div>
 
-        <nav class="menu" data-js="menu" aria-label="Menú principal">
+    <div class="menu_capa" data-js="capa-menu"> </div>
+   
+    <nav class="menu" data-js="menu" aria-label="Menú principal">
         <div class="menu_cabecera">
             <button class="icono" type="button" aria-label="Cerrar menú" data-js="cerrar-menu">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon"><path d="M3 5h18"/><path d="M3 12h18"/><path d="M3 19h18"/></svg>
@@ -48,12 +51,36 @@
         </div>
 
         <ul class="menu_lista">
-            <li><a href="#" class="menu_enlace menu_enlace--destacado">Black Friday -50%</a></li>
-            <li><a href="#" class="menu_enlace">Mujer</a></li>
-            <li><a href="mujer_tops.html" class="menu_enlace">Hombre</a></li>
-            <li><a href="#" class="menu_enlace">Accesorios</a></li>
+            <li class="menu_grupo" data-js="grupo">
+                <button class="menu_enlace menu_boton" type="button" aria-expanded="false" data-js="grupo-boton">
+                Mujer
+                </button>
+                <div class="menu_desplegable">
+                    <ul class="menu_sublista">
+                        <li><a href="mujer_tops.html" class="menu_subenlace">Tops</a></li>
+                        <li><a href="#" class="menu_subenlace">Chaquetas</a></li>
+                        <li><a href="#" class="menu_subenlace">Camisas</a></li>
+                    </ul>
+                </div>
+            </li>
+
+            <li class="menu_grupo" data-js="grupo">
+                <button class="menu_enlace menu_boton" type="button" aria-expanded="false" data-js="grupo-boton">
+                Hombre
+                </button>
+                <div class="menu_desplegable">
+                    <ul class="menu_sublista">
+                        <li><a href="hombre_pantalones.html" class="menu_subenlace">Pantalones</a></li>
+                        <li><a href="#" class="menu_subenlace">Camisas</a></li>
+                    </ul>
+                </div>
+            </li>
+
+            <li><a href="#" class="menu_enlace">Colección</a></li>
+            <li><a href="#" class="menu_enlace menu_enlace--destacado">Promociones</a></li>
         </ul>
-        </nav>
+    </nav>
+
     <main>
 
         <section class="hero">
@@ -61,8 +88,10 @@
             <source src="video/video-hero-01.mp4" type="video/mp4">
             </video>
             <div class="hero_contenido">
+                 <p class="hero_subtitulo">50%</p>
                 <h1 class="hero_titulo">BLACK FRIDAY</h1>
-                <p class="hero_subtitulo">HASTA 50%</p>
+               
+                <p class="hero_texto">EN PRODUCTOS SELECIONADOS</p>
                     <div class="hero_botones">
                         <a href="#" class="btn">COMPRAR AHORA</a>
                     </div>
@@ -84,47 +113,47 @@
                          </a>
                     </div>
                      <div class="info_producto">
-                         <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                        <p class="precio_producto">89,00 €</p>
+                        <h3 class="nombre_producto">VESTIDO HALTER</h3>
+                        <p class="precio_producto">79,95 EUR</p>
                     </div>
                 </article>
 
                 <article class="card_producto">
                     <div class="foto_producto">
-                         <a href="#">
+                        <a href="#">
                             <img class="producto" src="img/MUJER/02-mujer-producto.png" alt="Vestido negro de lentejuelas">
                             <img class="producto producto_hover" src="img/MUJER/02-mujer-producto-hover.png" alt="">
-                         </a>
+                        </a>
                     </div>
                      <div class="info_producto">
-                         <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                        <p class="precio_producto">89,00 €</p>
+                        <h3 class="nombre_producto">TOP VELVET ASIMÉTRICO</h3>
+                        <p class="precio_producto">22,95 EUR</p>
                     </div>
                 </article>
 
                 <article class="card_producto">
                     <div class="foto_producto">
-                         <a href="#">
+                        <a href="#">
                             <img class="producto" src="img/MUJER/03-mujer-producto.png" alt="Vestido negro de lentejuelas">
-                             <img class="producto producto_hover" src="img/MUJER/03-mujer-producto-hover.png" alt="">
-                         </a>
+                            <img class="producto producto_hover" src="img/MUJER/03-mujer-producto-hover.png" alt="">
+                        </a>
                     </div>
                      <div class="info_producto">
-                         <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                        <p class="precio_producto">89,00 €</p>
+                        <h3 class="nombre_producto">CAZADORA REVERSIBLE DOBLE FAZ</h3>
+                        <p class="precio_producto">59,95 EUR</p>
                     </div>
                 </article>
 
                 <article class="card_producto">
                     <div class="foto_producto">
-                         <a href="#">
+                        <a href="#">
                             <img class="producto" src="img/MUJER/04-mujer-producto.png" alt="Vestido negro de lentejuelas">
                             <img class="producto producto_hover" src="img/MUJER/04-mujer-producto-hover.png" alt="">
-                         </a>
+                        </a>
                     </div>
                      <div class="info_producto">
-                         <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                        <p class="precio_producto">89,00 €</p>
+                        <h3 class="nombre_producto">ABRIGO CORTO EFECTO PELO CINTURÓN</h3>
+                        <p class="precio_producto">89,95 EUR</p>
                     </div>
                 </article>
             </div>

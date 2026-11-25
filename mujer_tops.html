@@ -6,22 +6,24 @@
     <title>Document</title>
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/accesibilidad.css">
+    <script defer src="js/main.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="header">
         <div class="contenedor_header">
             <nav class="navegador">
-                <div class="nav_list">
-                    <button class="icono" type="button" aria-label="Menu">
+                <ul class="nav_list">
+                    <li><button class="icono" type="button" aria-label="Menu" data-js="abrir-menu">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon"><path d="M3 5h18"/><path d="M3 12h18"/><path d="M3 19h18"/></svg>
-                    </button>
-                    <button class="icono" type="button" aria-label="Buscar">
+                    </button></li>
+                    <li><button class="icono" type="button" aria-label="Buscar">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
-                    </button>
-                </div>
+                    </button></li>
+                </ul>
                 
             </nav>
 
@@ -34,6 +36,46 @@
             </div>
         </div>
     </header>
+
+    <div class="menu_capa" data-js="capa-menu"> </div>
+   
+    <nav class="menu" data-js="menu" aria-label="Menú principal">
+        <div class="menu_cabecera">
+            <button class="icono" type="button" aria-label="Cerrar menú" data-js="cerrar-menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon"><path d="M3 5h18"/><path d="M3 12h18"/><path d="M3 19h18"/></svg>
+            </button>
+        </div>
+
+        <ul class="menu_lista">
+            <li class="menu_grupo" data-js="grupo">
+                <button class="menu_enlace menu_boton" type="button" aria-expanded="false" data-js="grupo-boton">
+                Mujer
+                </button>
+                <div class="menu_desplegable">
+                    <ul class="menu_sublista">
+                        <li><a href="mujer_tops.html" class="menu_subenlace">Tops</a></li>
+                        <li><a href="#" class="menu_subenlace">Chaquetas</a></li>
+                        <li><a href="#" class="menu_subenlace">Camisas</a></li>
+                    </ul>
+                </div>
+            </li>
+
+            <li class="menu_grupo" data-js="grupo">
+                <button class="menu_enlace menu_boton" type="button" aria-expanded="false" data-js="grupo-boton">
+                Hombre
+                </button>
+                <div class="menu_desplegable">
+                    <ul class="menu_sublista">
+                        <li><a href="hombre_pantalones.html" class="menu_subenlace">Pantalones</a></li>
+                        <li><a href="#" class="menu_subenlace">Camisas</a></li>
+                    </ul>
+                </div>
+            </li>
+
+            <li><a href="#" class="menu_enlace">Colección</a></li>
+            <li><a href="#" class="menu_enlace menu_enlace--destacado">Promociones</a></li>
+        </ul>
+    </nav>
 
     <main>
         <section class="cabecera_apartado">
@@ -57,8 +99,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">VESTIDO HALTER</h3>
+                    <p class="precio_producto">79,95 EUR</p>
                 </div>
             </article>
 
@@ -70,8 +112,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">TOP VELVET ASIMÉTRICO</h3>
+                    <p class="precio_producto">22,95 EUR</p>
                 </div>
             </article>
 
@@ -83,8 +125,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">Blusa jacquard cuello drapeado</h3>
+                    <p class="precio_producto">29,99 EUR</p>
                 </div>
             </article>
 
@@ -96,8 +138,8 @@
                     </a>
                 </div>
                  <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">ABRIGO CORTO EFECTO PELO CINTURÓN</h3>
+                    <p class="precio_producto">89,95 EUR</p>
                 </div>
             </article>
             <article class="card_producto">
@@ -108,8 +150,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">TOP TERCIOPELO ABERTURA FLECOS</h3>
+                    <p class="precio_producto">35,95 EUR</p>
                 </div>
             </article>
 
@@ -121,8 +163,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">BLAZER CUADROS</h3>
+                    <p class="precio_producto">99,95 EUR</p>
                 </div>
             </article>
 
@@ -134,8 +176,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">VESTIDO LARGO SATINADO</h3>
+                    <p class="precio_producto">69,95 EUR</p>
                 </div>
             </article>
 
@@ -147,8 +189,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">BLAZER CRUZADA</h3>
+                    <p class="precio_producto">139,00 EUR</p>
                 </div>
             </article>
             <article class="card_producto">
@@ -159,8 +201,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">TOP CUELLO SUBIDO CUADROS</h3>
+                    <p class="precio_producto">25,95 EUR</p>
                 </div>
             </article>
             <article class="card_producto">
@@ -171,8 +213,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">VESTIDO BLAZER</h3>
+                    <p class="precio_producto">89,95 EUR</p>
                 </div>
             </article>
             <article class="card_producto">
@@ -183,8 +225,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">CAZADORA REVERSIBLE DOBLE FAZ</h3>
+                    <p class="precio_producto">59,95 EUR</p>
                 </div>
             </article>
             <article class="card_producto">
@@ -195,8 +237,8 @@
                     </a>
                 </div>
                 <div class="info_producto">
-                    <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                    <p class="precio_producto">89,00 €</p>
+                    <h3 class="nombre_producto">Top maglia collo alto</h3>
+                    <p class="precio_producto">39,99 EUR</p>
                 </div>
             </article>
         </div>
