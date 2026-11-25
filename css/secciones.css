@@ -1,0 +1,117 @@
+.titulo_cabecera_apartado{
+    padding: 30px 30px 15px;
+}
+.titulo_cabecera{
+    font-size: 25px;
+    font-weight: 600;
+}
+.categorias{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding-left: 30px;
+    padding-bottom: 30px;
+}
+.categoria{
+    background: none;
+    border: none;
+    border-bottom: 1px solid transparent;
+    font-size: 14px;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s;
+}
+.categoria:hover,
+.categoria--activo {
+    color: black;
+    border-bottom-color: black;
+}
+.producto_escaparate{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap:100px;
+    padding:30px;
+}
+.descripcion_producto{
+    font-size: 12px;
+}
+.escaparate{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+.seccion_escaparate{
+    padding: 30px 0 0;   
+}
+.seccion_titulo--look{
+    font-size: 20px;
+    padding-left: 0;
+}
+.contenedor_productos--look{
+    padding-left: 0;
+}
+.nombre_producto--look{
+    font-size: 12px;
+}
+.precio_producto--look{
+    font-size: 12px;
+}
+.escaparate_foto{
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+}
+.escaparate_img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.2s ease;
+}
+.escaparate_foto:hover .escaparate_img{
+    transform: scale(1.05);
+}
+
+.escaparate_informacion{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 80px;
+    padding-right: 90px;
+    
+}
+.escaparate_nombre{
+    font-size: 20px; 
+    font-weight: 400;
+    text-transform: uppercase;
+}
+.escaparate_precio{
+    font-size:18px;
+    font-weight: 400;
+}
+.escaparate_tallas{
+    padding-top: 30px;
+    border-top: 1px solid black;
+}
+.tallas_cabecera{
+    font-size: 16px;
+    text-transform: uppercase;
+}
+.tallas{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+.talla{
+    background: none;
+    border: none;
+    border-bottom: 1px solid transparent; 
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+.talla:hover{
+    border-bottom-color: black; 
+ }
+
+

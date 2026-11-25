@@ -5,8 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/accesibilidad.css">
-    <link rel="stylesheet" href="css/producto.css">
+    <link rel="stylesheet" href="css/secciones.css">
     <script defer src="js/main.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -119,10 +118,56 @@
                     </ul>
                 </div>
                 <div class="botones">
-                        <a href="#" class="btn">Añadir</a>
+                        <a href="#" class="btn btn--add">Añadir</a>
                         <a href="#" class="btn"></a>
                 </div>
 
+                <p class="descripcion_producto">Vestido con cuello halter y espalda descubierta. Detalle de aplicación de abalorios combinados a tono. Forro interior. Bajo recto con abertura en espalda. Cierre en cuello con botones ocultos.</p>
+
+                <div class="seccion_cabecera seccion_escaparate">
+                 <h2 class="seccion_titulo seccion_titulo--look">Completa tu look</h2>
+                </div>
+
+                <div class="contenedor_productos contenedor_productos--look">
+                    <article class="card_producto">
+                        <div class="foto_producto">
+                            <a href="#">
+                                <img class="producto" src="img/MUJER/01-mujer-producto.png" alt="Vestido negro de lentejuelas">
+                                <img class="producto producto_hover" src="img/MUJER/01-mujer-producto-hover.png" alt="">
+                            </a>
+                        </div>
+                        <div class="info_producto info_producto--look">
+                            <h3 class="nombre_producto nombre_producto--look">Vestido lentejuelas</h3>
+                            <p class="precio_producto precio_producto--look">89,00 €</p>
+                        </div>
+                    </article>
+
+                    <article class="card_producto">
+                        <div class="foto_producto">
+                            <a href="#">
+                                <img class="producto" src="img/MUJER/02-mujer-producto.png" alt="Vestido negro de lentejuelas">
+                                <img class="producto producto_hover" src="img/MUJER/02-mujer-producto-hover.png" alt="">
+                            </a>
+                        </div>
+                        <div class="info_producto">
+                            <h3 class="nombre_producto nombre_producto--look">Vestido lentejuelas</h3>
+                            <p class="precio_producto precio_producto--look">89,00 €</p>
+                        </div>
+                    </article>
+
+                    <article class="card_producto">
+                        <div class="foto_producto">
+                            <a href="#">
+                                <img class="producto" src="img/MUJER/03-mujer-producto.png" alt="Vestido negro de lentejuelas">
+                                <img class="producto producto_hover" src="img/MUJER/03-mujer-producto-hover.png" alt="">
+                            </a>
+                        </div>
+                        <div class="info_producto">
+                            <h3 class="nombre_producto nombre_producto--look">Vestido lentejuelas</h3>
+                            <p class="precio_producto precio_producto--look">89,00 €</p>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 
@@ -140,8 +185,8 @@
                          </a>
                     </div>
                      <div class="info_producto">
-                         <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                        <p class="precio_producto">89,00 €</p>
+                         <h3 class="nombre_producto nombre_producto--look">Vestido lentejuelas</h3>
+                        <p class="precio_producto precio_producto--look">89,00 €</p>
                     </div>
                 </article>
 
@@ -153,8 +198,8 @@
                          </a>
                     </div>
                      <div class="info_producto">
-                         <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                        <p class="precio_producto">89,00 €</p>
+                         <h3 class="nombre_producto nombre_producto--look">Vestido lentejuelas</h3>
+                        <p class="precio_producto precio_producto--look">89,00 €</p>
                     </div>
                 </article>
 
@@ -166,8 +211,8 @@
                          </a>
                     </div>
                      <div class="info_producto">
-                         <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                        <p class="precio_producto">89,00 €</p>
+                         <h3 class="nombre_producto nombre_producto--look">Vestido lentejuelas</h3>
+                        <p class="precio_producto precio_producto--look">89,00 €</p>
                     </div>
                 </article>
 
@@ -179,14 +224,56 @@
                          </a>
                     </div>
                      <div class="info_producto">
-                         <h3 class="nombre_producto">Vestido lentejuelas</h3>
-                        <p class="precio_producto">89,00 €</p>
+                         <h3 class="nombre_producto nombre_producto--look">Vestido lentejuelas</h3>
+                        <p class="precio_producto precio_producto--look">89,00 €</p>
                     </div>
                 </article>
             </div>
         </section>
-
-        
     </main>
+    <footer class="footer">
+        <div class="informacion_footer">
+            <form class="footer_boletin" action="#">
+                <label class="footer_titulo" for="email-boletin">Suscríbete a nuestro boletín</label>
+                <input class="footer_input" type="email" id="email-boletin" placeholder="Introduce tu correo electrónico *" required>
+            </form>
+            <div class="footer_columnas">
+                <div>
+                    <h3 class="footer_titulo">Contacto</h3>
+                    <ul class="footer_lista">
+                        <li><a href="mailto:hola@brume.com">hola@brume.com</a></li>
+                        <li><a href="tel:+34000000000">+34 000 000 000</a></li>
+                        <li><address>Calle Alguna 00<br>28000 Madrid, España</address></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer_titulo">Asistencia</h3>
+                    <ul class="footer_lista">
+                        <li><a href="#">Servicios</a></li>
+                        <li><a href="#">Devoluciones</a></li>
+                        <li><a href="#">Seguimiento del pedido</a></li>
+                        <li><a href="#">Preguntas frecuentes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer_titulo">Empresa</h3>
+                    <ul class="footer_lista">
+                        <li><a href="#">Sostenibilidad</a></li>
+                        <li><a href="#">Trabaja con nosotros</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer_titulo">Legal</h3>
+                    <ul class="footer_lista">
+                        <li><a href="#">Aviso legal</a></li>
+                        <li><a href="#">Política de privacidad</a></li>
+                        <li><a href="#">Política de cookies</a></li>
+                        <li><a href="#">Configuración de cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <p class="nav_logo logo_footer">BRUME</p>
+    </footer>
 </body>
 </html>

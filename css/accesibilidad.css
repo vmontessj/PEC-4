@@ -1,8 +1,0 @@
-@media (max-width: 900px) {
-  .contenedor_productos { grid-template-columns: repeat(2, 1fr); }
-  .producto_escaparate { grid-template-columns: 1fr; }
-  .escaparate { grid-template-columns: 1fr; }
-}
-.hero_titulo      { font-size: clamp(40px, 7vw, 80px); }
-.hero_subtitulo   { font-size: clamp(90px, 16vw, 200px); }
-.coleccion_titulo { font-size: clamp(70px, 14vw, 170px); }
