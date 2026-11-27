@@ -1,8 +1,8 @@
 .titulo_cabecera_apartado{
-    padding: 30px 30px 15px;
+    padding: 25px 30px 15px;
 }
 .titulo_cabecera{
-    font-size: 25px;
+    font-size:clamp(18px, 2vw, 25px);
     font-weight: 600;
 }
 .categorias{
@@ -28,8 +28,8 @@
 }
 .producto_escaparate{
     display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap:100px;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: clamp(20px, 4vw, 100px); 
     padding:30px;
 }
 .descripcion_producto{
@@ -45,16 +45,21 @@
 }
 .seccion_titulo--look{
     font-size: 20px;
-    padding-left: 0;
 }
 .contenedor_productos--look{
     padding-left: 0;
+    gap: 8px;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
 }
 .nombre_producto--look{
     font-size: 12px;
 }
 .precio_producto--look{
     font-size: 12px;
+}
+.info_producto--look{
+    padding-top: 10px; 
+    padding-left: 0;
 }
 .escaparate_foto{
     overflow: hidden;
@@ -75,17 +80,17 @@
     display: flex;
     flex-direction: column;
     gap: 30px;
-    padding-top: 80px;
-    padding-right: 90px;
+    padding-top: clamp(20px, 4vw, 80px);
+    padding-right: clamp(0px, 4vw, 90px);
     
 }
 .escaparate_nombre{
-    font-size: 20px; 
+    font-size:clamp(15px, 1.6vw, 22px); 
     font-weight: 400;
     text-transform: uppercase;
 }
 .escaparate_precio{
-    font-size:18px;
+    font-size:clamp(14px, 1.3vw, 18px);
     font-weight: 400;
 }
 .escaparate_tallas{
@@ -97,6 +102,7 @@
     text-transform: uppercase;
 }
 .tallas{
+    flex-wrap: wrap;        
     list-style: none;
     display: flex;
     gap: 30px;
@@ -108,10 +114,44 @@
     border-bottom: 1px solid transparent; 
     font-size: 15px;
     cursor: pointer;
-    transition: transform 0.1s;
 }
 .talla:hover{
     border-bottom-color: black; 
- }
-
-
+}
+.anuncio_blackfriday{
+    color:#c00;
+    font-size:clamp(13px, 1.3vw, 18px);
+}
+.escaparate_oferta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;                 
+}
+.texto_anuncio{
+   font-size: clamp(14px, 2vw, 25px);
+   text-align: center;
+}
+main > section.anuncio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #c00;
+    color: white;
+    padding: clamp(14px, 2.5vw, 35px) 20px;
+}
+@media (max-width: 900px) {
+    .producto_escaparate {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);   
+        gap: 24px;
+        padding: 20px;
+    }
+    .escaparate { grid-template-columns: 1fr; }                  
+    .escaparate_informacion { gap: 20px; padding: 0; }
+    .precio_producto--oferta { font-size: 13px; flex-wrap: wrap; }
+    .escaparate_tallas { padding-top: 20px; }
+    .tallas_cabecera { font-size: 12px; }
+    .tallas { gap: 10px 16px; margin-top: 12px; }
+    .talla { font-size: 13px; }
+    .descripcion_producto { font-size: 11px; }
+    .seccion_titulo--look { font-size: 15px; }
+}
