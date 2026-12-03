@@ -18,7 +18,7 @@ main > section.cabecera_apartado {
     top: var(--alto-header);
     z-index: 1;
     background-color: white;
-    }
+}
 
 html {
   scrollbar-width: none;     
@@ -442,6 +442,5 @@ body{
 @media (max-width: 900px) {
   .contenedor_productos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .informacion_footer { grid-template-columns: 1fr; }
-  .footer_columnas { grid-template-columns: repeat(2, 1fr); }
-        
+  .footer_columnas { grid-template-columns: repeat(2, 1fr); }   
 }
