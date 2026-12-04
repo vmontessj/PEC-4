@@ -1,5 +1,6 @@
 const menu = document.querySelector('[data-js="menu"]');
 const capa = document.querySelector('[data-js="capa-menu"]');
+const heroContenido = document.querySelector(".hero_contenido");
 
 function abrirMenu() {
   menu.classList.add('menu--abierto');
@@ -34,3 +35,11 @@ grupos.forEach((grupo) => {
     }
   });
 });
+
+if (heroContenido) {
+    for (let i = 0; i < heroContenido.children.length; i++) {
+        setTimeout(() => {
+            heroContenido.children[i].classList.add('visible');
+        }, i * 250);
+    }
+}

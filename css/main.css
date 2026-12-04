@@ -218,19 +218,29 @@ body{
     text-align: center;
     color: white;
 }
+.hero_contenido > * {
+    opacity: 0;     
+    transform: translateY(-20px);              
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.hero_contenido > .visible {
+    opacity: 1;
+    transform: translateY(0);                      
+}
 .hero_titulo{
-    font-size: clamp(40px, 7vw, 80px);
+    font-size: clamp(40px, 7vw, 90px);
     font-weight: 600;
     line-height: 1;
 }
 .hero_subtitulo{
-    font-size: clamp(90px, 16vw, 200px);
+    font-size: clamp(90px, 16vw, 250px);
     font-family:"Playfair Display", serif;
     font-style: italic;
 }
 .hero_texto{
     margin:30px;
-    font-size: 13px;
+    font-size: 16px;
 }
 .hero_botones{
     display: flex;
@@ -273,6 +283,7 @@ body{
 }
 .btn--color:hover{
     border-bottom-color: white;
+    background-color:transparent;
 }
 .btn--add{
     text-transform: uppercase;
