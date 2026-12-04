@@ -52,10 +52,11 @@ body{
     border-bottom-color: white;
     transition: background-color 0.1s, color 0.1s, border-color 0.1s;
 }
-.header--hero:hover{
+.header--hero:hover,
+.header--hero.header--scroll {
     background-color: white;
     color: black;
-    border-bottom-color:transparent;
+    border-bottom-color: black;
 }
 .nav_list{
     display: flex;
@@ -269,7 +270,7 @@ body{
     font-weight: 600;
     font-family: inherit;
     cursor: pointer;
-    padding: 15px;
+    padding: 13px;
     transition: background-color 0.2s, color 0.2s, border-color 0.2s; 
 }
 .btn:hover{

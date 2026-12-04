@@ -1,6 +1,8 @@
 const menu = document.querySelector('[data-js="menu"]');
 const capa = document.querySelector('[data-js="capa-menu"]');
 const heroContenido = document.querySelector(".hero_contenido");
+const headerHero = document.querySelector('.header--hero');
+const hero = document.querySelector('.hero');
 
 function abrirMenu() {
   menu.classList.add('menu--abierto');
@@ -42,4 +44,19 @@ if (heroContenido) {
             heroContenido.children[i].classList.add('visible');
         }, i * 250);
     }
+}
+
+if (headerHero && hero) {
+    function comprobarScroll() {
+        const limite = hero.offsetHeight - headerHero.offsetHeight;
+
+        if (window.scrollY > limite) {
+            headerHero.classList.add('header--scroll');
+        } else {
+            headerHero.classList.remove('header--scroll');
+        }
+    }
+
+    window.addEventListener('scroll', comprobarScroll);
+    comprobarScroll();  
 }
