@@ -1,8 +1,12 @@
 const menu = document.querySelector('[data-js="menu"]');
 const capa = document.querySelector('[data-js="capa-menu"]');
 const heroContenido = document.querySelector(".hero_contenido");
-const headerHero = document.querySelector('.header--hero');
-const hero = document.querySelector('.hero');
+const headerHero = document.querySelector(".header--hero");
+const hero = document.querySelector(".hero");
+const favoritos = document.querySelectorAll(".icono--favoritos");
+
+
+
 
 function abrirMenu() {
   menu.classList.add('menu--abierto');
@@ -60,3 +64,9 @@ if (headerHero && hero) {
     window.addEventListener('scroll', comprobarScroll);
     comprobarScroll();  
 }
+
+favoritos.forEach((favorito) => {
+    favorito.addEventListener("click", () => {
+        favorito.classList.toggle("icono--favoritos_03");
+    });
+});
