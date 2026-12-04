@@ -2,6 +2,7 @@
 ## Hero.
 Para el hero y según lo que hemos visto en clase, quise incluir una pequeña animación para los diferentes títulos y secciones que aparecen sobre el video. 
 Para esta he utilizado:
+
 `.hero_contenido > * {
     opacity: 0;     
     transform: translateY(-20px);              
@@ -12,9 +13,17 @@ Para esta he utilizado:
     opacity: 1;
     transform: translateY(0);                      
 }`
+
 De este modo, se aplica la opacidad a los hijos de la sección y se aplica tanto la transformación y la transición. Si lo añadía directamente en la sección que tenía como ".hero_contenido" se aplicaba al contenedor en sí y no se veía nada.
 
 ## Header / Nav .
+
+`.header--hero:hover,
+.header--hero.header--scroll {
+    background-color: white;
+    color: black;
+    border-bottom-color: black;
+}`
 
 # PEC 4. 
 Para esta entrega he diseñado y construido para una supuesta marca de ropa 4 páginas diferentes : index, secciones "mujer" y "hombre" y una página de producto. En relación al diseño final de la página web, hice algunos cambios estéticos y otras modificaciones pensando en una mejor estructura. 
