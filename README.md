@@ -17,13 +17,8 @@ Para esta he utilizado:
 De este modo, se aplica la opacidad a los hijos de la sección y se aplica tanto la transformación y la transición. Si lo añadía directamente en la sección que tenía como ".hero_contenido" se aplicaba al contenedor en sí y no se veía nada.
 
 ## Header / Nav .
+Para el header, quedaba terminar de hacerlo completamente funcional haciendo que, según el scroll que hiciera el usuario, volviera a su estado "hover" en el que es completamente visible. Para esto, he tomado como referencia el espacio / altura que ocupa el Hero, que es sobre la única sección en la que el Header estará transparente. 
 
-`.header--hero:hover,
-.header--hero.header--scroll {
-    background-color: white;
-    color: black;
-    border-bottom-color: black;
-}`
 
 # PEC 4. 
 Para esta entrega he diseñado y construido para una supuesta marca de ropa 4 páginas diferentes : index, secciones "mujer" y "hombre" y una página de producto. En relación al diseño final de la página web, hice algunos cambios estéticos y otras modificaciones pensando en una mejor estructura. 
