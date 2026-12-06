@@ -1,18 +1,21 @@
-.titulo_cabecera_apartado{
+.titulo_cabecera_apartado {
     padding: 25px 30px 15px;
 }
-.titulo_cabecera{
-    font-size:clamp(18px, 2vw, 25px);
+
+.titulo_cabecera {
+    font-size: clamp(18px, 2vw, 25px);
     font-weight: 600;
 }
-.categorias{
+
+.categorias {
     display: flex;
     gap: 20px;
     list-style: none;
     padding-left: 30px;
     padding-bottom: 30px;
 }
-.categoria{
+
+.categoria {
     background: none;
     border: none;
     border-bottom: 1px solid transparent;
@@ -21,117 +24,162 @@
     cursor: pointer;
     transition: color 0.2s, border-color 0.2s;
 }
+
 .categoria:hover,
 .categoria--activo {
     color: black;
     border-bottom-color: black;
 }
-.producto_escaparate{
+
+.producto_escaparate {
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-    gap: clamp(20px, 4vw, 100px); 
-    padding:30px;
+    gap: clamp(20px, 4vw, 100px);
+    padding: 30px;
 }
-.descripcion_producto{
+
+.descripcion_producto {
     font-size: 12px;
 }
-.escaparate{
+
+.escaparate {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
 }
-.seccion_escaparate{
-    padding: 30px 0 0;   
+
+.seccion_escaparate {
+    padding: 30px 0 0;
 }
-.seccion_titulo--look{
+
+.seccion_titulo--look {
     font-size: 20px;
 }
-.contenedor_productos--look{
+
+.contenedor_productos--look {
     padding-left: 0;
     gap: 8px;
     grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
 }
-.nombre_producto--look{
+
+.nombre_producto--look {
     font-size: 12px;
 }
-.precio_producto--look{
+
+.precio_producto--look {
     font-size: 12px;
 }
-.info_producto--look{
-    padding-top: 10px; 
+
+.info_producto--look {
+    padding-top: 10px;
     padding-left: 0;
 }
-.escaparate_foto{
+
+.escaparate_foto {
     overflow: hidden;
     aspect-ratio: 3 / 4;
 }
-.escaparate_img{
+
+.escaparate_img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
     transition: transform 0.2s ease;
 }
-.escaparate_foto:hover .escaparate_img{
+
+.escaparate_foto:hover .escaparate_img {
     transform: scale(1.05);
 }
 
-.escaparate_informacion{
+.escaparate_informacion {
     display: flex;
     flex-direction: column;
     gap: 30px;
     padding-top: clamp(20px, 4vw, 80px);
     padding-right: clamp(0px, 4vw, 90px);
-    
+
 }
-.escaparate_nombre{
-    font-size:clamp(15px, 1.6vw, 22px); 
+
+.escaparate_nombre {
+    font-size: clamp(15px, 1.6vw, 22px);
     font-weight: 400;
     text-transform: uppercase;
 }
-.escaparate_precio{
-    font-size:clamp(14px, 1.3vw, 18px);
+
+.escaparate_precio {
+    font-size: clamp(14px, 1.3vw, 18px);
     font-weight: 400;
 }
-.escaparate_tallas{
+
+.escaparate_tallas {
     padding-top: 30px;
     border-top: 1px solid black;
 }
-.tallas_cabecera{
+
+.tallas_cabecera {
     font-size: 16px;
     text-transform: uppercase;
 }
-.tallas{
-    flex-wrap: wrap;        
+
+.tallas {
+    flex-wrap: wrap;
     list-style: none;
     display: flex;
     gap: 30px;
     margin-top: 20px;
 }
-.talla{
+
+.talla {
     background: none;
     border: none;
-    border-bottom: 1px solid transparent; 
+    border-bottom: 1px solid transparent;
     font-size: 15px;
     cursor: pointer;
 }
-.talla:hover{
-    border-bottom-color: black; 
+
+.talla:hover {
+    border-bottom-color: black;
 }
-.anuncio_blackfriday{
-    color:#c00;
-    font-size:clamp(13px, 1.3vw, 18px);
+
+.talla--seleccionada {
+    border-bottom-color: black;
+    font-weight: 600;
 }
+
+.talla:disabled {
+    color: #bbb;
+    text-decoration: line-through;
+    cursor: not-allowed;
+}
+
+.talla:disabled:hover {
+    border-bottom-color: transparent; 
+}
+
+.tallas_aviso {
+    font-size: 13px;
+    margin-top: 12px;
+    min-height: 1em;    
+}
+
+.anuncio_blackfriday {
+    color: #c00;
+    font-size: clamp(13px, 1.3vw, 18px);
+}
+
 .escaparate_oferta {
     display: flex;
     flex-direction: column;
-    gap: 8px;                 
+    gap: 8px;
 }
-.texto_anuncio{
-   font-size: clamp(14px, 2vw, 25px);
-   text-align: center;
+
+.texto_anuncio {
+    font-size: clamp(14px, 2vw, 25px);
+    text-align: center;
 }
-main > section.anuncio {
+
+main>section.anuncio {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -139,19 +187,50 @@ main > section.anuncio {
     color: white;
     padding: clamp(14px, 2.5vw, 35px) 20px;
 }
+
 @media (max-width: 900px) {
     .producto_escaparate {
-        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);   
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
         gap: 24px;
         padding: 20px;
     }
-    .escaparate { grid-template-columns: 1fr; }                  
-    .escaparate_informacion { gap: 20px; padding: 0; }
-    .precio_producto--oferta { font-size: 13px; flex-wrap: wrap; }
-    .escaparate_tallas { padding-top: 20px; }
-    .tallas_cabecera { font-size: 12px; }
-    .tallas { gap: 10px 16px; margin-top: 12px; }
-    .talla { font-size: 13px; }
-    .descripcion_producto { font-size: 11px; }
-    .seccion_titulo--look { font-size: 15px; }
+
+    .escaparate {
+        grid-template-columns: 1fr;
+    }
+
+    .escaparate_informacion {
+        gap: 20px;
+        padding: 0;
+    }
+
+    .precio_producto--oferta {
+        font-size: 13px;
+        flex-wrap: wrap;
+    }
+
+    .escaparate_tallas {
+        padding-top: 20px;
+    }
+
+    .tallas_cabecera {
+        font-size: 12px;
+    }
+
+    .tallas {
+        gap: 10px 16px;
+        margin-top: 12px;
+    }
+
+    .talla {
+        font-size: 13px;
+    }
+
+    .descripcion_producto {
+        font-size: 11px;
+    }
+
+    .seccion_titulo--look {
+        font-size: 15px;
+    }
 }
