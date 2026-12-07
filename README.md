@@ -1,9 +1,10 @@
 # PEC 5.
 ## Hero.
-Para el hero y según lo que hemos visto en clase, quise incluir una pequeña animación para los diferentes títulos y secciones que aparecen sobre el video. 
+Para el hero y según lo que hemos visto en clase, quise incluir una pequeña animación para los diferentes títulos y secciones que aparecen sobre el video.
+Ahora los textos y botones que aparecen sobre el vídeo entran en cascada.
 Para esta he utilizado:
-
-`.hero_contenido > * {
+```css
+.hero_contenido > * {
     opacity: 0;     
     transform: translateY(-20px);              
     transition: opacity 0.8s ease, transform 0.8s ease;
@@ -12,13 +13,25 @@ Para esta he utilizado:
 .hero_contenido > .visible {
     opacity: 1;
     transform: translateY(0);                      
-}`
-
+}
+```
 De este modo, se aplica la opacidad a los hijos de la sección y se aplica tanto la transformación y la transición. Si lo añadía directamente en la sección que tenía como ".hero_contenido" se aplicaba al contenedor en sí y no se veía nada.
 
-## Header / Nav .
+## Header / Nav.
 Para el header, quedaba terminar de hacerlo completamente funcional haciendo que, según el scroll que hiciera el usuario, volviera a su estado "hover" en el que es completamente visible. Para esto, he tomado como referencia el espacio / altura que ocupa el Hero, que es sobre la única sección en la que el Header estará transparente. 
 
+### Buscador.
+El botón de "buscar" ahora tiene su interacción y abre la pestaña para buscar productos dentro de la página. 
+
+## Favoritos
+Al pulsar el corazón de una tarjeta, se rellena de rojo para marcar el producto como favorito. Al volver a pulsarlo, se desmarca.
+
+## Sección Producto.
+En la sección de "producto" faltaba añadir funcionalidad a las tallas, ahora se pueden seleccionar únicamente las disponibles, y al presionar el botón "añadir" se añade el producto a la cesta con un contador. He añadido que, al intentar añadir el producto sin seleccionar una talla, salte un pequeño texto en rojo que avise al usuario. 
+El número de productos de la cesta se guarda con localStorage, así que el contador se mantiene al cambiar de página y al recargar.
+
+## Secciones Mujer / Hombre
+He añadido la interacción que faltaba en los filtros de categorías. Cada tarjeta tiene un atributo `data-categoria` y cada botón un `data-filtro`. Al pulsar un filtro, el JavaScript marca ese botón y oculta las tarjetas que no pertenecen a esa categoría. Una prenda puede tener varias categorías (por ejemplo, un vaquero recto aparece en "Vaqueros" y en "Rectos").
 
 # PEC 4. 
 Para esta entrega he diseñado y construido para una supuesta marca de ropa 4 páginas diferentes : index, secciones "mujer" y "hombre" y una página de producto. En relación al diseño final de la página web, hice algunos cambios estéticos y otras modificaciones pensando en una mejor estructura. 
