@@ -107,6 +107,20 @@ if (buscador && capaBuscador && inputBuscador && botonBuscar) {
   });
 }
 
+/* CESTA: CONTADOR GUARDADO */
+const cesta = document.querySelector('[data-js="cesta"]');
+const contador = document.querySelector('[data-js="cesta-contador"]');
+let productosEnCesta = Number(localStorage.getItem('productosEnCesta')) || 0;
+
+function pintarContador() {
+  if (productosEnCesta > 0) {
+    contador.textContent = productosEnCesta;
+    contador.classList.add('cesta_contador--visible');
+    cesta.setAttribute('aria-label', `Carrito, ${productosEnCesta} productos`);
+  }
+}
+
+pintarContador();
 
 /* SELECCIÓN DE TALLA */
 const listaTallas = document.querySelector('[data-js="tallas"]');
@@ -134,19 +148,15 @@ if (listaTallas) {
   /*  CESTA */
   const botonAñadir = document.querySelector('[data-js="añadir"]');
   const aviso = document.querySelector('[data-js="aviso-talla"]');
-  const cesta = document.querySelector('[data-js="cesta"]');
-  const contador = document.querySelector('[data-js="cesta-contador"]');
-  let productosEnCesta = 0;
-
+  
   botonAñadir.addEventListener('click', () => {
     const elegida = listaTallas.querySelector('.talla--seleccionada');
 
     if (elegida) {
       aviso.textContent = '';
       productosEnCesta++;
-      contador.textContent = productosEnCesta;
-      contador.classList.add('cesta_contador--visible');
-      cesta.setAttribute('aria-label', `Carrito, ${productosEnCesta} productos`);
+      localStorage.setItem('productosEnCesta', productosEnCesta);
+      pintarContador();
     } else {
       aviso.textContent = 'Seleccione una talla.';
     }
