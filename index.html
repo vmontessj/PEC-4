@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,31 +9,74 @@
     <script defer src="js/main.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <header class="header header--hero">
         <div class="contenedor_header">
             <nav class="navegador">
                 <ul class="nav_list">
                     <li><button class="icono" type="button" aria-label="Menu" data-js="abrir-menu">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon"><path d="M3 5h18"/><path d="M3 12h18"/><path d="M3 19h18"/></svg>
-                    </button></li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon">
+                                <path d="M3 5h18" />
+                                <path d="M3 12h18" />
+                                <path d="M3 19h18" />
+                            </svg>
+                        </button></li>
                     <li><button class="icono" type="button" aria-label="Buscar" data-js="abrir-buscador">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
-                    </button></li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-search preview-icon">
+                                <path d="m21 21-4.34-4.34" />
+                                <circle cx="11" cy="11" r="8" />
+                            </svg>
+                        </button></li>
                 </ul>
-                
+
             </nav>
 
             <a href="index.html" class="nav_logo">BRUME</a>
 
             <div class="nav_iconos">
                 <ul class="nav_list">
-                    <li><button class="icono" aria-label="Mi cuenta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round preview-icon"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></button></li>
-                    <li><button class="icono" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></button></li>
-                    <li><button class="icono" href="" aria-label="Carrito"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handbag preview-icon"><path d="M2.048 18.566A2 2 0 0 0 4 21h16a2 2 0 0 0 1.952-2.434l-2-9A2 2 0 0 0 18 8H6a2 2 0 0 0-1.952 1.566z"/><path d="M8 11V6a4 4 0 0 1 8 0v5"/></svg></button></li>
-                </ul>    
+                    <li>
+                        <button class="icono" aria-label="Mi cuenta">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round"
+                                class="lucide lucide-user-round preview-icon">
+                                <circle cx="12" cy="8" r="5" />
+                                <path d="M20 21a8 8 0 0 0-16 0" />
+                            </svg>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="icono" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+                            </svg>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="icono icono--cesta" type="button" aria-label="Carrito" data-js="cesta"><svg xmlns="http://www.w3.org/2000/svg"
+                                width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="lucide lucide-handbag preview-icon">
+                                <path
+                                    d="M2.048 18.566A2 2 0 0 0 4 21h16a2 2 0 0 0 1.952-2.434l-2-9A2 2 0 0 0 18 8H6a2 2 0 0 0-1.952 1.566z" />
+                                <path d="M8 11V6a4 4 0 0 1 8 0v5" />
+                            </svg>
+                            <span class="cesta_contador" data-js="cesta-contador" aria-hidden="true"></span>
+                        </button>
+                        </li>
+                </ul>
             </div>
 
 
@@ -43,26 +87,38 @@
     <div class="buscador" data-js="buscador">
         <form class="buscador_form" action="#" role="search">
             <button class="icono" type="submit" aria-label="Buscar">
-               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-search preview-icon">
+                    <path d="m21 21-4.34-4.34" />
+                    <circle cx="11" cy="11" r="8" />
+                </svg>
             </button>
-            <input class="buscador_input" type="search" id="campo-busqueda" placeholder="BUSCAR" aria-label="Buscar productos" data-js="buscador-input">
-            
+            <input class="buscador_input" type="search" id="campo-busqueda" placeholder="BUSCAR"
+                aria-label="Buscar productos" data-js="buscador-input">
+
         </form>
     </div>
 
     <div class="menu_capa" data-js="capa-menu"> </div>
-   
+
     <nav class="menu" data-js="menu" aria-label="Menú principal">
         <div class="menu_cabecera">
             <button class="icono" type="button" aria-label="Cerrar menú" data-js="cerrar-menu">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-text-align-justify preview-icon"><path d="M3 5h18"/><path d="M3 12h18"/><path d="M3 19h18"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-text-align-justify preview-icon">
+                    <path d="M3 5h18" />
+                    <path d="M3 12h18" />
+                    <path d="M3 19h18" />
+                </svg>
             </button>
         </div>
 
         <ul class="menu_lista">
             <li class="menu_grupo" data-js="grupo">
                 <button class="menu_enlace menu_boton" type="button" aria-expanded="false" data-js="grupo-boton">
-                Mujer
+                    Mujer
                 </button>
                 <div class="menu_desplegable">
                     <ul class="menu_sublista">
@@ -75,7 +131,7 @@
 
             <li class="menu_grupo" data-js="grupo">
                 <button class="menu_enlace menu_boton" type="button" aria-expanded="false" data-js="grupo-boton">
-                Hombre
+                    Hombre
                 </button>
                 <div class="menu_desplegable">
                     <ul class="menu_sublista">
@@ -94,35 +150,42 @@
 
         <section class="hero">
             <video class="hero_video" autoplay muted loop playsinline>
-            <source src="video/video-hero-01.mp4" type="video/mp4">
+                <source src="video/video-hero-01.mp4" type="video/mp4">
             </video>
             <div class="hero_contenido">
                 <p class="hero_subtitulo">50%</p>
                 <h1 class="hero_titulo">BLACK FRIDAY</h1>
-               
+
                 <p class="hero_texto">EN PRODUCTOS SELECIONADOS</p>
-                    <div class="hero_botones">
-                        <a href="#" class="btn">COMPRAR AHORA</a>
-                    </div>
+                <div class="hero_botones">
+                    <a href="#" class="btn">COMPRAR AHORA</a>
+                </div>
             </div>
 
         </section>
-        
+
         <section class="destacados">
             <div class="seccion_cabecera">
-                 <h2 class="seccion_titulo">APROVECHA EL BLACK FRIDAY</h2>
+                <h2 class="seccion_titulo">APROVECHA EL BLACK FRIDAY</h2>
             </div>
 
             <div class="contenedor_productos">
                 <article class="card_producto">
                     <div class="foto_producto">
-                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></button>
-                         <a href="producto.html">
-                            <img class="producto" src="img/MUJER/01-mujer-producto.png" alt="Vestido largo negro de lentejuelas con cuello halter">
+                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-heart preview-icon">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+                            </svg></button>
+                        <a href="producto.html">
+                            <img class="producto" src="img/MUJER/01-mujer-producto.png"
+                                alt="Vestido largo negro de lentejuelas con cuello halter">
                             <img class="producto producto_hover" src="img/MUJER/01-mujer-producto-hover.png" alt="">
-                         </a>
+                        </a>
                     </div>
-                     <div class="info_producto">
+                    <div class="info_producto">
                         <h3 class="nombre_producto">VESTIDO HALTER</h3>
                         <p class="precio_producto precio_producto--oferta">
                             <del class="precio_antiguo">79,95 EUR</del>
@@ -133,13 +196,20 @@
 
                 <article class="card_producto">
                     <div class="foto_producto">
-                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></button>
+                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-heart preview-icon">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+                            </svg></button>
                         <a href="#">
-                            <img class="producto" src="img/MUJER/02-mujer-producto.png" alt="Top negro de terciopelo sin mangas con bajo asimétrico de encaje">
+                            <img class="producto" src="img/MUJER/02-mujer-producto.png"
+                                alt="Top negro de terciopelo sin mangas con bajo asimétrico de encaje">
                             <img class="producto producto_hover" src="img/MUJER/02-mujer-producto-hover.png" alt="">
                         </a>
                     </div>
-                     <div class="info_producto">
+                    <div class="info_producto">
                         <h3 class="nombre_producto">TOP VELVET ASIMÉTRICO</h3>
                         <p class="precio_producto precio_producto--oferta">
                             <del class="precio_antiguo">22,95 EUR</del>
@@ -150,13 +220,20 @@
 
                 <article class="card_producto">
                     <div class="foto_producto">
-                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></button>
+                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-heart preview-icon">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+                            </svg></button>
                         <a href="#">
-                            <img class="producto" src="img/MUJER/14-mujer-producto.jpg" alt="Modelo con blazer cruzada gris de cuadros y falda de piel negra">
+                            <img class="producto" src="img/MUJER/14-mujer-producto.jpg"
+                                alt="Modelo con blazer cruzada gris de cuadros y falda de piel negra">
                             <img class="producto producto_hover" src="img/MUJER/14-mujer-producto-hover.jpg" alt="">
                         </a>
                     </div>
-                     <div class="info_producto">
+                    <div class="info_producto">
                         <h3 class="nombre_producto">BLAZER CRUZADA</h3>
                         <p class="precio_producto precio_producto--oferta">
                             <del class="precio_antiguo">139,00 EUR</del>
@@ -167,17 +244,24 @@
 
                 <article class="card_producto">
                     <div class="foto_producto">
-                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></button>
+                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-heart preview-icon">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+                            </svg></button>
                         <a href="#">
-                            <img class="producto" src="img/MUJER/04-mujer-producto.png" alt="Abrigo corto marrón oscuro de pelo sintético con cinturón">
+                            <img class="producto" src="img/MUJER/04-mujer-producto.png"
+                                alt="Abrigo corto marrón oscuro de pelo sintético con cinturón">
                             <img class="producto producto_hover" src="img/MUJER/04-mujer-producto-hover.png" alt="">
                         </a>
                     </div>
-                     <div class="info_producto">
+                    <div class="info_producto">
                         <h3 class="nombre_producto">ABRIGO CORTO EFECTO PELO CINTURÓN</h3>
                         <p class="precio_producto precio_producto--oferta">
                             <del class="precio_antiguo">89,95 EUR</del>
-                            <ins class="precio_nuevo">76,95 EUR</ins> 
+                            <ins class="precio_nuevo">76,95 EUR</ins>
                         </p>
                     </div>
                 </article>
@@ -193,15 +277,22 @@
 
         <section class="destacados">
             <div class="seccion_cabecera">
-                 <h2 class="seccion_titulo">NOVEDADES PARA TI</h2>
+                <h2 class="seccion_titulo">NOVEDADES PARA TI</h2>
             </div>
 
             <div class="contenedor_productos">
                 <article class="card_producto">
                     <div class="foto_producto">
-                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></button>
+                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-heart preview-icon">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+                            </svg></button>
                         <a href="#">
-                            <img class="producto" src="img/HOMBRE/09-hombre-producto.jpg" alt="Modelo con pantalón vaquero azul claro y jersey de rayas">
+                            <img class="producto" src="img/HOMBRE/09-hombre-producto.jpg"
+                                alt="Modelo con pantalón vaquero azul claro y jersey de rayas">
                             <img class="producto producto_hover" src="img/HOMBRE/09-hombre-producto-hover.jpg" alt="">
                         </a>
                     </div>
@@ -212,9 +303,16 @@
                 </article>
                 <article class="card_producto">
                     <div class="foto_producto">
-                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></button>
+                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-heart preview-icon">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+                            </svg></button>
                         <a href="#">
-                            <img class="producto" src="img/MUJER/09-mujer-producto.png" alt="Top marrón de cuadros con cuello subido y botones">
+                            <img class="producto" src="img/MUJER/09-mujer-producto.png"
+                                alt="Top marrón de cuadros con cuello subido y botones">
                             <img class="producto producto_hover" src="img/MUJER/09-mujer-producto-hover.png" alt="">
                         </a>
                     </div>
@@ -225,9 +323,16 @@
                 </article>
                 <article class="card_producto">
                     <div class="foto_producto">
-                        <button class="icono icono--favoritos icono--favoritos_02" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></button>
+                        <button class="icono icono--favoritos icono--favoritos_02" aria-label="Favoritos"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-heart preview-icon">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+                            </svg></button>
                         <a href="#">
-                            <img class="producto" src="img/MUJER/13-mujer-producto.jpg" alt="Modelo con vestido blazer negro y medias de encaje">
+                            <img class="producto" src="img/MUJER/13-mujer-producto.jpg"
+                                alt="Modelo con vestido blazer negro y medias de encaje">
                             <img class="producto producto_hover" src="img/MUJER/13-mujer-producto-hover.jpg" alt="">
                         </a>
                     </div>
@@ -238,9 +343,16 @@
                 </article>
                 <article class="card_producto">
                     <div class="foto_producto">
-                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></button>
+                        <button class="icono icono--favoritos" aria-label="Favoritos"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-heart preview-icon">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+                            </svg></button>
                         <a href="#">
-                            <img class="producto" src="img/HOMBRE/10-hombre-producto.jpg" alt="Modelo con vaqueros verdes lavados y camiseta verde lima">
+                            <img class="producto" src="img/HOMBRE/10-hombre-producto.jpg"
+                                alt="Modelo con vaqueros verdes lavados y camiseta verde lima">
                             <img class="producto producto_hover" src="img/HOMBRE/10-hombre-producto-hover.jpg" alt="">
                         </a>
                     </div>
@@ -256,7 +368,8 @@
         <div class="informacion_footer">
             <form class="footer_boletin" action="#">
                 <label class="footer_titulo" for="email-boletin">Suscríbete a nuestro boletín</label>
-                <input class="footer_input" type="email" id="email-boletin" placeholder="Introduce tu correo electrónico *" required>
+                <input class="footer_input" type="email" id="email-boletin"
+                    placeholder="Introduce tu correo electrónico *" required>
             </form>
             <div class="footer_columnas">
                 <div>
@@ -264,7 +377,9 @@
                     <ul class="footer_lista">
                         <li><a href="mailto:hola@brume.com">hola@brume.com</a></li>
                         <li><a href="tel:+34000000000">+34 000 000 000</a></li>
-                        <li><address>Calle Alguna 00<br>28000 Madrid, España</address></li>
+                        <li>
+                            <address>Calle Alguna 00<br>28000 Madrid, España</address>
+                        </li>
                     </ul>
                 </div>
                 <div>
@@ -297,4 +412,5 @@
         <p class="nav_logo logo_footer">BRUME</p>
     </footer>
 </body>
+
 </html>

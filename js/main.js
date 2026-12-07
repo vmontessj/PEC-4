@@ -113,29 +113,71 @@ const listaTallas = document.querySelector('[data-js="tallas"]');
 
 if (listaTallas) {
   const tallas = listaTallas.querySelectorAll('.talla');
-
   tallas.forEach((talla) => {
     talla.addEventListener('click', () => {
+      const yaEstabaMarcada = talla.classList.contains('talla--seleccionada');
+
       tallas.forEach((otra) => {
         otra.classList.remove('talla--seleccionada');
         otra.setAttribute('aria-pressed', 'false');
       });
 
-      talla.classList.add('talla--seleccionada');
+      if (!yaEstabaMarcada) {
+        talla.classList.add('talla--seleccionada');
         talla.setAttribute('aria-pressed', 'true');
-      });
-    });
-
-    const botonAñadir = document.querySelector('[data-js="añadir"]');
-    const aviso = document.querySelector('[data-js="aviso-talla"]');
-
-    botonAñadir.addEventListener('click', () => {
-      const elegida = listaTallas.querySelector('.talla--seleccionada');
-
-      if (elegida) {
-        aviso.textContent = `Talla ${elegida.textContent} añadida a la cesta`;
-      } else {
-        aviso.textContent = 'Selecciona una talla antes de añadir';
       }
     });
+  });
+
+const botonAñadir = document.querySelector('[data-js="añadir"]');
+const aviso = document.querySelector('[data-js="aviso-talla"]');
+const cesta = document.querySelector('[data-js="cesta"]');
+const contador = document.querySelector('[data-js="cesta-contador"]');
+let productosEnCesta = 0;
+
+botonAñadir.addEventListener('click', () => {
+  const elegida = listaTallas.querySelector('.talla--seleccionada');
+
+  if (elegida) {
+    aviso.textContent = '';                                  
+    productosEnCesta++;
+    contador.textContent = productosEnCesta;
+    contador.classList.add('cesta_contador--visible');
+    cesta.setAttribute('aria-label', `Carrito, ${productosEnCesta} productos`);
+    }else{
+      aviso.textContent = 'Seleccione una talla.';
+    }
+});
+}
+
+/*FILTROS DE PRODUCTOS */
+const listaFiltros = document.querySelector('[data-js="filtros"]');
+
+if (listaFiltros) {
+  const botonesFiltro = listaFiltros.querySelectorAll('.categoria');
+  const tarjetas = document.querySelectorAll('.contenedor_productos .card_producto');
+
+  botonesFiltro.forEach((boton) => {
+    boton.addEventListener('click', () => {
+      const filtro = boton.dataset.filtro;
+
+      botonesFiltro.forEach((otro) => {
+        otro.classList.remove('categoria--activo');
+        otro.setAttribute('aria-pressed', 'false');
+      });
+      
+      boton.classList.add('categoria--activo');
+      boton.setAttribute('aria-pressed', 'true');
+
+      tarjetas.forEach((tarjeta) => {
+        const categorias = tarjeta.dataset.categoria.split(' ');
+
+        if (filtro === 'todo' || categorias.includes(filtro)) {
+          tarjeta.classList.remove('oculto');
+        } else {
+          tarjeta.classList.add('oculto');
+        }
+       });
+    });
+  });
 }
