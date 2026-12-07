@@ -89,6 +89,7 @@ if (buscador && capaBuscador && inputBuscador && botonBuscar ) {
   }
 
   botonBuscar.addEventListener("click", abrirBuscador);
+  capaBuscador.addEventListener("click", cerrarBuscador);
 
   document.addEventListener("keydown", (evento) => {
     if (evento.key === "Escape") {
@@ -165,7 +166,7 @@ if (listaFiltros) {
         otro.classList.remove('categoria--activo');
         otro.setAttribute('aria-pressed', 'false');
       });
-      
+
       boton.classList.add('categoria--activo');
       boton.setAttribute('aria-pressed', 'true');
 
