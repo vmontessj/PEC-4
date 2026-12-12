@@ -624,6 +624,9 @@ body {
     line-height: 0.8;
 }
 
+.oculto {
+    display: none;
+}
 
 @media (max-width: 900px) {
     .contenedor_productos {
@@ -639,6 +642,3 @@ body {
     }
 }
 
-.oculto {
-    display: none;
-}
