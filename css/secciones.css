@@ -208,11 +208,6 @@ main>section.anuncio {
         padding: 0;
     }
 
-    .precio_producto--oferta {
-        font-size: 13px;
-        flex-wrap: wrap;
-    }
-
     .escaparate_tallas {
         padding-top: 20px;
     }
@@ -237,10 +232,51 @@ main>section.anuncio {
     .seccion_titulo--look {
         font-size: 15px;
     }
+     .precio_producto {
+        font-size: 13px;       
+    }
+
+    .precio_producto--oferta {
+        flex-wrap: wrap;        
+    }
 }
 @media (max-width: 600px) {
+    .contenedor_header {
+        padding: 0 16px;         
+    }
+
+    .nav_list,
+    .nav_iconos {
+        gap: 16px;                
+    }
+
+    .nav_logo {
+        font-size: 24px;         
+    }
+
+    .icono svg {
+        width: 18px;
+        height: 18px;
+    }
     .producto_escaparate {
-        grid-template-columns: 1fr;   /* fotos arriba, información debajo */
+        grid-template-columns: 1fr;
+    }
+
+    .escaparate {
+        display: flex;                   
+        overflow-x: auto;                
+        scroll-snap-type: x mandatory;    
+        scrollbar-width: none;            
+        gap: 0;
+    }
+
+    .escaparate::-webkit-scrollbar {
+        display: none;                    
+    }
+
+    .escaparate_foto {
+        flex: 0 0 100%;                   
+        scroll-snap-align: start;
     }
 
     .btn--add {
