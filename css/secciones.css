@@ -237,12 +237,13 @@ main>section.anuncio {
     .seccion_titulo--look {
         font-size: 15px;
     }
-    .btn--add {
-        width: 100%;          
-        padding: 10px 0;    
+}
+@media (max-width: 600px) {
+    .producto_escaparate {
+        grid-template-columns: 1fr;   /* fotos arriba, información debajo */
     }
 
-    .escaparate_nombre {
-        font-size: 13px;
+    .btn--add {
+        width: 100%;
     }
 }
