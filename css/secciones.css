@@ -136,6 +136,8 @@
     border-bottom: 1px solid transparent;
     font-size: 15px;
     cursor: pointer;
+    color:black;
+    font-family: inherit;
 }
 
 .talla:hover {
@@ -234,5 +236,13 @@ main>section.anuncio {
 
     .seccion_titulo--look {
         font-size: 15px;
+    }
+    .btn--add {
+        width: 100%;          
+        padding: 10px 0;    
+    }
+
+    .escaparate_nombre {
+        font-size: 13px;
     }
 }
